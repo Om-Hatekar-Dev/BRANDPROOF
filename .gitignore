@@ -11,3 +11,6 @@ build/
 brandproof.db
 *.inconsistent-backup
 uploads/
+
+# Visual Studio cache
+.vs/
