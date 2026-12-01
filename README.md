@@ -172,3 +172,7 @@ BRANDPROOF/
 ├── docker-compose.yml
 └── README.md
 ```
+## Development Updates
+
+This repository is continuously updated with new AI and Machine Learning experiments.
+
